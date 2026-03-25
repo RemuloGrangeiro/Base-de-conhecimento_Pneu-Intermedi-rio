@@ -1,0 +1,135 @@
+[
+  {
+    "nome": "Fórmula 1",
+    "descricao": "A Fórmula 1 é considerada o ápice do automobilismo mundial, unindo velocidade extrema, tecnologia de ponta e estratégia em um espetáculo que encanta milhões de fãs ao redor do planeta. Criada em 1950, a categoria evoluiu de forma impressionante, transformando carros simples e rápidos em verdadeiras máquinas de engenharia avançada, capazes de ultrapassar 350 km/h enquanto mantêm níveis extraordinários de controle e segurança.",
+    "data_criacao": "1950",
+    "link": "https://www.formula1.com/",
+    "tags": [
+      "Automobilismo",
+      "Monoposto",
+      "Corrida",
+      "Esporte"
+    ]
+  },
+  {
+    "nome": "World Endurance Championship (WEC)",
+    "descricao": "O WEC, ou Campeonato Mundial de Endurance, é uma das competições mais fascinantes e desafiadoras do automobilismo. Diferente das corridas tradicionais de velocidade pura, o endurance coloca à prova não apenas a rapidez dos carros, mas também a resistência das máquinas, a habilidade dos pilotos e a eficiência impecável das equipes. Criado pela FIA e o ACO, o campeonato ganhou destaque mundial graças a provas emblemáticas, como as lendárias 24 Horas de Le Mans, onde carros e pilotos enfrentam um dia inteiro de pista, alternando turnos de condução e lidando com mudanças bruscas de clima, desgaste de pneus e estratégias complexas. A categoria se destaca pela variedade de classes competindo juntas, como os modernos protótipos Hypercar, que representam o ápice tecnológico das montadoras, e os ágeis GT3, que aproximam o público de modelos derivados de carros esportivos reais. Essa diversidade torna as corridas ainda mais imprevisíveis e emocionantes, com batalhas em vários níveis do grid simultaneamente",
+    "data_criacao": "2012",
+    "link": "https://www.fiawec.com/",
+    "tags": [
+      "Automobilismo",
+      "Endurance",
+      "Protótipo",
+      "Hypercar",
+      "GT"
+    ]
+  },
+  {
+    "nome": "Fórmula Indy",
+    "descricao": "A IndyCar é uma das categorias mais tradicionais e empolgantes do automobilismo norte-americano, conhecida por combinar alta velocidade, variedade de pistas e disputas extremamente equilibradas. Diferente de outras competições que se concentram em um tipo específico de circuito, a IndyCar se destaca pela diversidade: os pilotos enfrentam ovais de altíssima velocidade, circuitos mistos e pistas de rua desafiadoras, o que exige versatilidade, técnica refinada e muita coragem.",
+    "data_criacao": "1996",
+    "link": "https://www.indycar.com/",
+    "tags": [
+      "Automobilismo",
+      "Monoposto",
+      "Oval",
+      "EUA"
+    ]
+  },
+  {
+    "nome": "NASCAR",
+    "descricao": "A NASCAR é uma das categorias mais populares dos Estados Unidos, famosa por suas corridas intensas, disputas roda a roda e a atmosfera vibrante que envolve cada etapa. Diferente de outras modalidades do automobilismo, a NASCAR se destaca principalmente por seus circuitos ovais, onde os carros passam boa parte do tempo lado a lado, em alta velocidade, formando grandes pelotões conhecidos como pack racing. Isso cria um espetáculo imprevisível, onde qualquer erro mínimo pode desencadear acidentes impressionantes, como o famoso Big One.",
+    "data_criacao": "1948",
+    "link": "https://www.nascar.com/",
+    "tags": [
+      "Automobilismo",
+      "Stock Car",
+      "Oval",
+      "EUA"
+    ]
+  },
+  {
+    "nome": "WRC (Mundial de Rali)",
+    "descricao": "O WRC é o auge do rali mundial, uma categoria que leva os pilotos e suas máquinas aos cenários mais extremos do planeta. Diferentemente das pistas fechadas do automobilismo tradicional, o Mundial de Rali coloca os competidores em estradas reais — de neve, terra, gelo, lama ou asfalto — enfrentando condições imprevisíveis e trechos de altíssima dificuldade. Cada etapa, chamada de rally, é dividida em Especiais cronometradas, onde os pilotos correm sozinhos contra o relógio, guiados por seus navegadores, que ditam cada curva, salto e obstáculo com precisão cirúrgica.",
+    "data_criacao": "1973",
+    "link": "https://www.wrc.com/",
+    "tags": [
+      "Automobilismo",
+      "Rali",
+      "Off-road",
+      "Esporte"
+    ]
+  },
+  {
+    "nome": "MotoGP",
+    "descricao": "A MotoGP é a categoria máxima do motociclismo mundial, onde pilotos extremamente habilidosos conduzem máquinas que ultrapassam 350 km/h em pistas que exigem precisão, coragem e reflexos quase sobre-humanos. Considerada o equivalente sobre duas rodas da Fórmula 1, a MotoGP reúne as motos mais avançadas do planeta, equipadas com eletrônica sofisticada, materiais ultraleves e motores capazes de entregar aceleração brutal e frenagens impressionantes.",
+    "data_criacao": "1949",
+    "link": "https://www.motogp.com/",
+    "tags": [
+      "Motociclismo",
+      "Corrida",
+      "Esporte",
+      "Moto"
+    ]
+  },
+  {
+    "nome": "Fórmula E",
+    "descricao": "A Fórmula E é a principal categoria de automobilismo totalmente elétrica do mundo, criada para unir competição de alto nível com inovação tecnológica e sustentabilidade. Desde sua estreia em 2014, ela revolucionou o esporte a motor ao mostrar que velocidade e consciência ambiental podem andar lado a lado. Com carros movidos exclusivamente por baterias, a categoria serve como um laboratório para o desenvolvimento de tecnologias que futuramente chegam aos veículos elétricos de rua, como sistemas de regeneração de energia e baterias mais eficientes.",
+    "data_criacao": "2014",
+    "link": "https://fiaformulae.com/",
+    "tags": [
+      "Motociclismo",
+      "Corrida",
+      "Monoposto",
+      "Elétrica"
+    ]
+  },
+  {
+    "nome": "Aerodinâmica ",
+    "descricao": "A aerodinâmica é um dos pilares fundamentais do automobilismo moderno, influenciando diretamente o desempenho, a estabilidade e a eficiência de qualquer veículo de corrida. Independentemente da categoria, seja na Fórmula 1, no WEC, na IndyCar, na NASCAR ou na Fórmula E — o estudo do ar que flui ao redor do carro define como ele acelera, freia, curva e até como economiza combustível ou energia. No automobilismo, o ar deixa de ser um simples elemento ao redor do veículo e passa a ser uma verdadeira ferramenta de performance.",
+    "data_criacao": "Veja esse estudo realizado por Mateus Naime Lorenzetti e Heidi, sobre o GURNEY FLAP NOS PERFIS DE ASA",
+    "link": "https://ojs.focopublicacoes.com.br/foco/article/view/8754/6185",
+    "tags": [
+      "Automobilismo",
+      "Técnica",
+      "Física",
+      "Engenharia"
+    ]
+  },
+  {
+    "nome": "Pneus",
+    "descricao": "Os pneus são um dos componentes mais importantes do automobilismo, muitas vezes mais decisivos do que a potência do motor ou a aerodinâmica. Eles representam o único ponto de contato entre o veículo e o solo, determinando a aderência, a estabilidade, a capacidade de frenagem e o comportamento nas curvas. Em resumo: é nos pneus que toda a performance do carro realmente acontece.",
+    "data_criacao": "Matéria do RaceTeq ",
+    "link": "https://www.raceteq.com/articles/2024/08/the-science-behind-tyre-degradation-in-formula-1",
+    "tags": [
+      "Automobilismo",
+      "Técnica",
+      "Componente",
+      "Aderência"
+    ]
+  },
+  {
+    "nome": "Suspensão",
+    "descricao": "A suspensão é um dos sistemas mais importantes e sofisticados do automobilismo, responsável por conectar o carro ao solo e garantir que toda a potência, frenagem e aerodinâmica possam ser aproveitadas de forma eficiente. Muitas vezes invisível aos olhos do público, a suspensão é essencial para manter o controle, a estabilidade e o comportamento dinâmico do veículo em todas as situações de pista — de curvas lentas a altas velocidades, de retas longas a zebras agressivas.",
+    "data_criacao": "Artigo sobre suspensão",
+    "link": "http://ftp.demec.ufpr.br/disciplinas/TMEC078/Aulas/Seward/Capitulo%204/Cap04-texto.pdf",
+    "tags": [
+      "Automobilismo",
+      "Técnica",
+      "Componente",
+      "Suspensão"
+    ]
+  },
+  {
+    "nome": "Motor e mecânica",
+    "descricao": "O motor e a mecânica são o coração do automobilismo, responsáveis por transformar energia em velocidade, resistência e performance. Em cada categoria, desde a Fórmula 1 até a NASCAR, passando pelo WEC, IndyCar e MotoGP, os motores são desenvolvidos para operar no limite absoluto, combinando potência extrema com durabilidade e precisão mecânica. O trabalho do motor não é apenas gerar força: ele precisa fazê-lo de forma eficiente, estável e confiável em condições que desafiam a física.",
+    "data_criacao": "Artigo sobre Física na F1",
+    "link": "https://fisica.alegre.ufes.br/sites/fisica.alegre.ufes.br/files/jornal_online_9a_edicao_0.pdf",
+    "tags": [
+      "Automobilismo",
+      "Técnica",
+      "Mecânica",
+      "Motor"
+    ]
+  }
+]
